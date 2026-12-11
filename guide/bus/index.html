@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>진천군 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 진천군 생활정보</title>
+<meta name="description" content="진천군 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/jincheon/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="진천군 버스 시간표 — 시내버스 실시간 도착·첫차 막차·시외버스 요금 | 진천군 생활정보">
+<meta property="og:description" content="진천군 시내버스 시간표와 실시간 도착, 첫차·막차, 시외·고속버스 행선지별 출발 시각과 요금을 정리했습니다. 버스 탈 때 바로 찾아볼 수 있게 표로 옮겼습니다.">
+<meta property="og:url" content="https://seosan-info.github.io/jincheon/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "진천군 생활정보", "item": "https://seosan-info.github.io/jincheon/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/jincheon/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/jincheon/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 진천군 생활정보 열기</a>
+<p class="site">진천군 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>진천군 버스노선표 — 시내버스·시외버스 시간표</h1>
+<p class="lead">진천군에서 타는 시내버스 노선과 정류장, 시외·고속버스 시간표입니다. 노선·경유지·첫차·막차·요금을 표로 정리했습니다.</p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 87개와 정류장 5,454곳입니다. 자료 기준 2026-12-12. 출처: TAGO 국가대중교통정보센터 진천군(33350) 경유정류소.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">70</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">도장마을</td><td class="cell">41</td></tr>
+<tr><td class="cell">71</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">선옥</td><td class="cell">35</td></tr>
+<tr><td class="cell">72</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">32</td></tr>
+<tr><td class="cell">73</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">덕산</td><td class="cell">59</td></tr>
+<tr><td class="cell">74</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">선옥</td><td class="cell">37</td></tr>
+<tr><td class="cell">75</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">도장</td><td class="cell">40</td></tr>
+<tr><td class="cell">76</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">아담맨션</td><td class="cell">134</td></tr>
+<tr><td class="cell">77</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">아담맨션</td><td class="cell">53</td></tr>
+<tr><td class="cell">80</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">장척</td><td class="cell">29</td></tr>
+<tr><td class="cell">81</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">가암</td><td class="cell">18</td></tr>
+<tr><td class="cell">82</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">가암</td><td class="cell">29</td></tr>
+<tr><td class="cell">83</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">새동네</td><td class="cell">28</td></tr>
+<tr><td class="cell">90</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">수청마을</td><td class="cell">29</td></tr>
+<tr><td class="cell">91</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">진천신협</td><td class="cell">140</td></tr>
+<tr><td class="cell">100</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">85</td></tr>
+<tr><td class="cell">101</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">42</td></tr>
+<tr><td class="cell">102</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">103</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">50</td></tr>
+<tr><td class="cell">104</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">102</td></tr>
+<tr><td class="cell">105</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">54</td></tr>
+<tr><td class="cell">106</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">81</td></tr>
+<tr><td class="cell">107</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">53</td></tr>
+<tr><td class="cell">108</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">43</td></tr>
+<tr><td class="cell">110</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">29</td></tr>
+<tr><td class="cell">111</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">114</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">광혜원시외버스터미널</td><td class="cell">42</td></tr>
+<tr><td class="cell">120</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">꽃동네학교</td><td class="cell">68</td></tr>
+<tr><td class="cell">121</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">50</td></tr>
+<tr><td class="cell">122</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">123</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">꽃동네학교</td><td class="cell">53</td></tr>
+<tr><td class="cell">124</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">30</td></tr>
+<tr><td class="cell">125</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">23</td></tr>
+<tr><td class="cell">150</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">진천덕산아파트</td><td class="cell">128</td></tr>
+<tr><td class="cell">151</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">꽃동네학교</td><td class="cell">88</td></tr>
+<tr><td class="cell">170</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">수문</td><td class="cell">46</td></tr>
+<tr><td class="cell">172</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">한국고용정보원</td><td class="cell">62</td></tr>
+<tr><td class="cell">173</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">한국고용정보원</td><td class="cell">68</td></tr>
+<tr><td class="cell">186</td><td class="cell">농어촌(일반)버스</td><td class="cell">광혜원시외버스터미널</td><td class="cell">혁신도시공용터미널</td><td class="cell">30</td></tr>
+<tr><td class="cell">200</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">182</td></tr>
+<tr><td class="cell">202</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">93</td></tr>
+<tr><td class="cell">204</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">194</td></tr>
+<tr><td class="cell">206</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">95</td></tr>
+<tr><td class="cell">207</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">94</td></tr>
+<tr><td class="cell">208</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">연탄리-문화회관</td><td class="cell">90</td></tr>
+<tr><td class="cell">210</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">안릉</td><td class="cell">41</td></tr>
+<tr><td class="cell">211</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">석복</td><td class="cell">57</td></tr>
+<tr><td class="cell">230</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">보탑사</td><td class="cell">81</td></tr>
+<tr><td class="cell">231</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">보탑사</td><td class="cell">49</td></tr>
+<tr><td class="cell">240</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">신리</td><td class="cell">50</td></tr>
+<tr><td class="cell">250</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">원암</td><td class="cell">24</td></tr>
+<tr><td class="cell">251</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">원암</td><td class="cell">22</td></tr>
+<tr><td class="cell">252</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">한건연립</td><td class="cell">20</td></tr>
+<tr><td class="cell">260</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">내동마을</td><td class="cell">28</td></tr>
+<tr><td class="cell">261</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">내동마을</td><td class="cell">32</td></tr>
+<tr><td class="cell">300</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">사정마을</td><td class="cell">34</td></tr>
+<tr><td class="cell">301</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">사정마을</td><td class="cell">36</td></tr>
+<tr><td class="cell">302</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">사정마을</td><td class="cell">56</td></tr>
+<tr><td class="cell">310</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">상노</td><td class="cell">67</td></tr>
+<tr><td class="cell">311</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">입장(회차지)</td><td class="cell">80</td></tr>
+<tr><td class="cell">312</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">상노</td><td class="cell">56</td></tr>
+<tr><td class="cell">320</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">하백</td><td class="cell">62</td></tr>
+<tr><td class="cell">321</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">학동</td><td class="cell">196</td></tr>
+<tr><td class="cell">330</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">학동</td><td class="cell">50</td></tr>
+<tr><td class="cell">500</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">123</td></tr>
+<tr><td class="cell">501</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">73</td></tr>
+<tr><td class="cell">502</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">74</td></tr>
+<tr><td class="cell">503</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">79</td></tr>
+<tr><td class="cell">504</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">72</td></tr>
+<tr><td class="cell">505</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">63</td></tr>
+<tr><td class="cell">506</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">감곡장호원역</td><td class="cell">95</td></tr>
+<tr><td class="cell">508</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">73</td></tr>
+<tr><td class="cell">509</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">84</td></tr>
+<tr><td class="cell">510</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">삼호2리</td><td class="cell">55</td></tr>
+<tr><td class="cell">511</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">512</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">50</td></tr>
+<tr><td class="cell">513</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">무극버스터미널</td><td class="cell">65</td></tr>
+<tr><td class="cell">520</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">광혜원시외버스터미널</td><td class="cell">39</td></tr>
+<tr><td class="cell">530</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">금강공업</td><td class="cell">136</td></tr>
+<tr><td class="cell">531</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">금강공업</td><td class="cell">139</td></tr>
+<tr><td class="cell">532</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">신척리(홍개)</td><td class="cell">50</td></tr>
+<tr><td class="cell">540</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">장관리</td><td class="cell">27</td></tr>
+<tr><td class="cell">541</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">장관리</td><td class="cell">32</td></tr>
+<tr><td class="cell">550</td><td class="cell">농어촌(일반)버스</td><td class="cell">진천종합터미널</td><td class="cell">물미마을</td><td class="cell">38</td></tr>
+<tr><td class="cell">560</td><td class="cell">농어촌(일반)버스</td><td class="cell">광혜원시외버스터미널</td><td class="cell">월성리</td><td class="cell">7</td></tr>
+<tr><td class="cell">570</td><td class="cell">농어촌(일반)버스</td><td class="cell">광혜원시외버스터미널</td><td class="cell">광혜원면 노인회분회</td><td class="cell">15</td></tr>
+<tr><td class="cell">571</td><td class="cell">농어촌(일반)버스</td><td class="cell">광혜원시외버스터미널</td><td class="cell">진천종합터미널</td><td class="cell">79</td></tr>
+<tr><td class="cell">580</td><td class="cell">농어촌(일반)버스</td><td class="cell">광혜원시외버스터미널</td><td class="cell">작은실원</td><td class="cell">52</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">70번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 도장마을</b> (20개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 하구(웃개미실) · 상구 · 상구 · 하구 · 도장 · 도장마을</p>
+<p class="desc"><b>기지마을 → 진천종합터미널</b> (21개 정류장) — 기지마을 · 선옥 · 장암 · 장암 · 양암 · 습지마을 · 상고 · 하고 · 어지미 · 인산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2070%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">71번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 선옥</b> (18개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 옥동초등학교 · 장암 · 장암 · 선옥</p>
+<p class="desc"><b>기지마을 → 진천종합터미널</b> (17개 정류장) — 기지마을 · 도장 · 삼흥마을 · 하구 · 상구 · 하구(웃개미실) · 양암 · 상고 · 하고 · 어지미 · 인산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2071%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">72번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (32개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 습지마을 · 하구(웃개미실) · 상구 · 상구 · 하구 · 도장 · 도장마을 · 기지마을 · 선옥 · 장암 · 하석 · 혁신도시도서관 · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2072%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">73번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 덕산</b> (33개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 습지마을 · 옥동초등학교 · 장암 · 장암 · 선옥 · 기지마을 · 도장 · 도장마을 · 삼흥마을 · 하구 · 상구 · 하구(웃개미실) · 양암 · 옥동 · 몽촌 · 한천초등학교 · 시장1구 · 진천덕산아파트 · 덕산</p>
+<p class="desc"><b>덕산 → 진천종합터미널</b> (26개 정류장) — 덕산 · 시장1구 · 한천초등학교 · 몽촌 · 옥동 · 옥동초등학교 · 장암 · 장암 · 선옥 · 기지마을 · 도장 · 삼흥마을 · 하구 · 상구 · 하구(웃개미실) · 양암 · 상고 · 하고 · 어지미 · 인산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2073%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">74번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 선옥</b> (19개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 습지마을 · 옥동초등학교 · 장암 · 장암 · 선옥</p>
+<p class="desc"><b>기지마을 → 진천종합터미널</b> (18개 정류장) — 기지마을 · 도장마을 · 도장 · 삼흥마을 · 하구 · 상구 · 하구(웃개미실) · 양암 · 상고 · 하고 · 어지미 · 인산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2074%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">75번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 도장</b> (20개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 습지마을 · 하구(웃개미실) · 상구 · 상구 · 하구 · 도장</p>
+<p class="desc"><b>기지마을 → 진천종합터미널</b> (20개 정류장) — 기지마을 · 선옥 · 장암 · 장암 · 양암 · 상고 · 하고 · 어지미 · 인산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2075%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">76번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 아담맨션</b> (22개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 아담맨션</p>
+<p class="desc"><b>생거진천치유의숲 → 진천종합터미널</b> (29개 정류장) — 생거진천치유의숲 · 아담맨션 · 이월터미널 · 일영마을 · 이월터미널 · 이월 · 노은실 · 이월농공단지 · SKC진천공장 · 서원 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 대소시장입구</b> (38개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 인산 · 어지미 · 하고 · 상고 · 습지마을 · 하구(웃개미실) · 상구 · 상구 · 하구 · 도장 · 기지마을 · 선옥 · 장암 · 장암 · 옥동 · 몽촌 · 한천초등학교 · 시장1구 · 덕산 · 가신마을 · 하태 · 신다랭이 · 온새미마을 · 미곡2리 · 삼정리 · 기흥윗마을아파트 · 대소중학교 · 대소시장입구</p>
+<p class="desc"><b>대소면행정복지센터 → 진천종합터미널</b> (45개 정류장) — 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정2리 · 소석리 · 수태1리 · 부윤1리 · 부윤 · 부윤1리 · 수태1리 · 소석리 · 삼정2리 · 기흥윗마을아파트 · 대소중학교 · 대소시장입구 · 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정리 · 가척 · 가척 · 신척리(홍개) · 가척 · 신다랭이 · 하태 · 가신마을 · 덕산 · 상목 · 하목 · 귀농 · 귀농1구.2구 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2076%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">77번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 아담맨션</b> (27개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 궁동 · 궁골 · 서원 · 중복 · SKC진천공장 · 이월농공단지 · 노은실 · 이월(이월중학교) · 이월 · 일영마을 · 이월 · 아담맨션</p>
+<p class="desc"><b>생거진천치유의숲 → 진천종합터미널</b> (26개 정류장) — 생거진천치유의숲 · 아담맨션 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 서원 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2077%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">80번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 장척</b> (16개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 옹암 · 새동네 · 상덕 · 하덕 · 하덕 · 산척리 · 장척</p>
+<p class="desc"><b>우렁터 → 진천종합터미널</b> (13개 정류장) — 우렁터 · 상가마을 · 상신리 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2080%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">81번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 가암</b> (10개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암</p>
+<p class="desc"><b>주구마을 → 진천종합터미널</b> (8개 정류장) — 주구마을 · 산청마을 · 케이푸드밸리 · 송두2길 · 새터 · 산호오크힐아파트 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2081%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">82번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 가암</b> (21개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 옹암 · 새동네 · 상덕 · 하덕 · 하덕 · 산척리 · 장척 · 우렁터 · 상가마을 · 상신리 · 가암 · 가암</p>
+<p class="desc"><b>주구마을 → 진천종합터미널</b> (8개 정류장) — 주구마을 · 산청마을 · 케이푸드밸리 · 송두2길 · 새터 · 산호오크힐아파트 · 진천중학교 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2082%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">83번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 새동네</b> (18개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 상신리 · 상가마을 · 우렁터 · 이상설생가(산직마을) · 장척 · 산척리 · 하덕 · 하덕 · 새동네</p>
+<p class="desc"><b>옹암 → 진천종합터미널</b> (10개 정류장) — 옹암 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2083%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">90번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 수청마을</b> (17개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 중방 · 중방 · 중방 · 수청 · 내기 · 수청마을</p>
+<p class="desc"><b>용사마을 → 진천종합터미널</b> (12개 정류장) — 용사마을 · 수청마을 · 중방 · 중방 · 중방 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2090%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">91번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 진천신협</b> (34개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 중방 · 중방 · 중방 · 수청 · 내기 · 수청마을 · 용사마을 · 수청마을 · 수청 · 중방 · 중방 · 중방 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협</p>
+<p class="desc"><b>진천종합터미널 → 진천종합터미널</b> (52개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 서원 · 중복 · SKC진천공장 · 이월농공단지 · 노은실 · 이월(이월중학교) · 이월 · 일영마을 · 이월 · 아담맨션 · 생거진천치유의숲 · 아담맨션 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 서원 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 수청마을</b> (17개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 중방 · 중방 · 중방 · 수청 · 내기 · 수청마을</p>
+<p class="desc"><b>용사마을 → 진천종합터미널</b> (18개 정류장) — 용사마을 · 수청마을 · 수청 · 중방 · 중방 · 중방 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>용사마을 → 진천종합터미널</b> (19개 정류장) — 용사마을 · 수청마을 · 수청 · 중방 · 중방 · 중방 · 매산 · 가암 · 진천I.C(상신리) · 케이푸드밸리 · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%2091%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">100번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (37개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (48개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 나우하이빌 · 합목리 · 합목리 · 상촌마을 · 신척산업단지 · 신척산단 · 힐데스하임 · 신척산단 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20100%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">101번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (42개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 쌍정5리 · 마산1리 · 인곡리 · 마산1리 · 쌍정5리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20101%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">102번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (49개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 나우하이빌 · 합목리 · 합목리 · 상촌마을 · 신척산업단지 · 신척산단 · 힐데스하임 · 신척산단 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡2리.아랫말 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20102%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">103번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (50개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널 · 한국소비자원 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 두성리마을 · 두성리 · 맹동산업단지 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20103%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">104번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (49개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (53개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 서전중학교 · 영무예다음1차 · B3정문(이마트) · 천년나무4단지 정문.서전중학교 · 리슈빌정문 · 예다음아파트3단지 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 한국석유관리원 · 한국소비자원 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20104%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">105번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (54개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 한국석유관리원 · 한국소비자원 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡2리.아랫말 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20105%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">106번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (38개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (43개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 상촌마을 · 신척산업단지 · 신척산단 · 힐데스하임 · 신척산단 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20106%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">107번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (53개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 한국석유관리원 · 한국소비자원 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20107%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">108번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (43개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널 · 한국소비자원 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 두성리마을 · 두성리 · 맹동산업단지 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20108%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">110번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (29개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20110%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">111번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (24개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소마을 · 신돈 · 용촌3리 · 용촌1리(돈덕) · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (34개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 가신마을 · 하태 · 신다랭이 · 가척 · 가척 · 신척리(홍개) · 가척 · 가척 · 한천마을 · 덕산 · 용소마을 · 신돈 · 용촌3리 · 용촌1리(돈덕) · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20111%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">114번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 광혜원시외버스터미널</b> (42개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 가신마을 · 하태 · 신다랭이 · 삼정리 · 기흥윗마을아파트 · 대소중학교 · 대소시장입구 · 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정리 · 온새미마을 · 미곡2리 · 삼정리 · 기흥윗마을아파트 · 대소중학교 · 대소시장입구 · 대소면행정복지센터 · 오류1리 · 오류3리 · 대소산업단지 · 대소산수화아파트 · 대풍리 · 중방골 · 광혜원시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20114%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">120번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 꽃동네학교</b> (26개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교</p>
+<p class="desc"><b>중리 → 진천종합터미널</b> (42개 정류장) — 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널 · 한국소비자원 · 대하육교 · 영무예다음2차 · 우미린아파트 정문 · 영무예다음1차 · B3정문(이마트) · 천년나무4단지 정문.서전중학교 · 천년나무7단지 · 신평 · 묘봉 · 용몽리 · 진천덕산아파트 · 덕산 · 나우하이빌 · 합목리 · 합목리 · 상촌마을 · 신척산업단지 · 신척산단 · 힐데스하임 · 신척산단 · 상촌마을 · 산수1교차로 · 산수산업단지 · 귀농1구.2구 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20120%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">121번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (50개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교 · 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 본성1리 · 본성2리 · 쌍정2리 · 쌍정3리 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20121%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">122번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (58개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교 · 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널 · 한국소비자원 · 체육공원 · 맹동혁신도시출장소 · 윗맹골공원 · 두성리마을 · 두성리 · 맹동산업단지 · 맹동(파출소) · 인곡1리 · 꽃동네정류소 · 인곡리 · 인곡리 · 오양골 · 봉곡2리 · 봉곡1리 · 용계2리.신개천 · 영풍아파트 · 용천초등학교 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20122%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">123번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 꽃동네학교</b> (26개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교</p>
+<p class="desc"><b>중리 → 진천종합터미널</b> (27개 정류장) — 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널 · 한국소비자원 · 새마을금고 · 용촌1리 · 신돈리 · 용소 · 덕산 · 상목 · 하목 · 귀농 · 귀농1구.2구 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20123%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">124번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (30개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 귀농 · 하목 · 상목 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교 · 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20124%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">125번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 혁신도시공용터미널</b> (23개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 가암 · 매산 · 귀농 · 산수산업단지 · 합목리 · 합목리 · 나우하이빌 · 덕산 · 용소 · 신돈리 · 용촌1리 · 예다음아파트3단지 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20125%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">150번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 진천덕산아파트</b> (36개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 원대 · 원대 · 영주원 · 영신 · 마두 · 상구 · 하구(웃개미실) · 양암 · 옥동 · 몽촌 · 한천초등학교 · 시장1구 · 진천덕산아파트</p>
+<p class="desc"><b>덕산 → 진천종합터미널</b> (28개 정류장) — 덕산 · 덕산 · 시장1구 · 한천초등학교 · 몽촌 · 옥동 · 양암 · 하구(웃개미실) · 상구 · 마두 · 영신 · 영주원 · 원대 · 원대 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 진천덕산아파트</b> (27개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 원대 · 원대 · 영주원 · 영신 · 마두 · 상구 · 하구(웃개미실) · 양암 · 옥동 · 몽촌 · 한천초등학교 · 시장1구 · 진천덕산아파트</p>
+<p class="desc"><b>덕산 → 진천종합터미널</b> (37개 정류장) — 덕산 · 덕산 · 시장1구 · 한천초등학교 · 몽촌 · 옥동 · 양암 · 하구(웃개미실) · 상구 · 마두 · 영신 · 영주원 · 원대 · 원대 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20150%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">151번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 꽃동네학교</b> (43개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 원대 · 원대 · 영주원 · 영신 · 마두 · 상구 · 하구(웃개미실) · 양암 · 옥동 · 몽촌 · 한천초등학교 · 시장1구 · 덕산 · 진천덕산아파트 · 용몽리 · 묘봉 · 신평 · 천년나무4단지 · 천년나무4단지 정문 · B3정문(센텀아파트) · 아모리움내안에정문 · 우미린스테이 정문 · 동일하이빌 · 대하육교 · 한국가스안전공사 · 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교</p>
+<p class="desc"><b>중리 → 진천종합터미널</b> (45개 정류장) — 중리 · 꽃동네학교 · 통동리 · 한국고용정보원 · 혁신도시공용터미널 · 한국소비자원 · 대하육교 · 영무예다음2차 · 우미린아파트 정문 · 영무예다음1차 · B3정문(이마트) · 천년나무4단지 정문.서전중학교 · 천년나무7단지 · 신평 · 묘봉 · 용몽리 · 진천덕산아파트 · 덕산 · 덕산 · 시장1구 · 한천초등학교 · 몽촌 · 옥동 · 양암 · 하구(웃개미실) · 상구 · 마두 · 영신 · 영주원 · 원대 · 원대 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20151%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">170번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 수문</b> (21개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 금곡리 · 수문</p>
+<p class="desc"><b>금한 → 진천종합터미널</b> (25개 정류장) — 금한 · 하영 · 죽현 · 어은 · 수문 · 금곡리 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20170%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">172번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 한국고용정보원</b> (33개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 금곡리 · 수문 · 어은 · 죽현 · 하영 · 상영 · 삼선 · 삼선 · 신통리 · 상통 · 중리 · 꽃동네학교 · 통동리 · 한국고용정보원</p>
+<p class="desc"><b>혁신도시공용터미널 → 진천종합터미널</b> (29개 정류장) — 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교 · 중리 · 상통 · 신통리 · 삼선 · 삼선 · 상영 · 금한 · 하영 · 죽현 · 어은 · 수문 · 금곡리 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 진천중학교 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20172%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">173번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 한국고용정보원</b> (34개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 금곡리 · 수문 · 어은 · 죽현 · 하영 · 금한 · 상영 · 삼선 · 삼선 · 신통리 · 상통 · 중리 · 꽃동네학교 · 통동리 · 한국고용정보원</p>
+<p class="desc"><b>혁신도시공용터미널 → 진천종합터미널</b> (34개 정류장) — 혁신도시공용터미널 · 한국고용정보원 · 통동리 · 꽃동네학교 · 중리 · 상통 · 신통리 · 삼선 · 삼선 · 상영 · 하영 · 죽현 · 어은 · 수문 · 금곡리 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20173%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">186번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>광혜원시외버스터미널 → 혁신도시공용터미널</b> (30개 정류장) — 광혜원시외버스터미널 · 부영아파트 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정2리 · 소석리 · 수태1리 · 부윤1리 · 부윤 · 용촌2리 · 봉현2리.봉암 · 마산2리 · 마산 · 마산1리 · 쌍정5리 · 두성리 · 두성리마을 · 선들공원 · 윗맹골공원 · 맹동혁신도시출장소 · 체육공원 · 한국가스안전공사 · 혁신도시공용터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20186%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">200번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (41개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 청양(양화저리) · 은암리 · 은암리 · 은암산단 · 금성 · 보타사입구 · 탑선리 · 연탄리-37사단 · 연탄3리-쇠마루 · 연탄4리-금곡 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (46개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 연탄4리-금곡 · 연탄3리-쇠마루 · 연탄리-37사단 · 탑선리 · 보타사입구 · 금성 · 은암산단 · 은암리 · 은암리 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 삼일아파트</b> (50개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 청양(양화저리) · 은암리 · 은암리 · 은암산단 · 금성 · 보타사입구 · 탑선리 · 연탄리-37사단 · 연탄3리-쇠마루 · 연탄4리-금곡 · 연탄리-문화회관 · 삼보사거리 · 상하수도사업소 · 증평우체국 · 농협중앙회 · 주공아파트 · 형석중-고등학교 · 형석중-고등학교 · 대성베르힐 · 삼일아파트</p>
+<p class="desc"><b>증평우체국 → 진천종합터미널</b> (45개 정류장) — 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 연탄4리-금곡 · 연탄3리-쇠마루 · 연탄리-37사단 · 탑선리 · 보타사입구 · 금성 · 은암산단 · 은암리 · 은암리 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20200%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">202번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (47개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 양화마을 · 가죽마을 · 연화 · 연화마을 · 반탄 · 반탄 · 연화마을 · 진암리(사곡) · 진동-우군 · 상촌 · 대구동 · 구정초교 · 용대-금성 · 구암 · 수의 · 쇠마루-연탄리 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (46개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 연탄4리-금곡 · 연탄3리-쇠마루 · 연탄리-37사단 · 탑선리 · 보타사입구 · 금성 · 은암산단 · 은암리 · 은암리 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20202%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">204번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (47개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 양화마을 · 가죽마을 · 연화 · 연화마을 · 반탄 · 반탄 · 연화마을 · 진암리(사곡) · 진동-우군 · 상촌 · 대구동 · 구정초교 · 용대-금성 · 구암 · 수의 · 쇠마루-연탄리 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (53개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 쇠마루-연탄리 · 수의 · 구암 · 용대-금성 · 구정초교 · 대구동 · 상촌 · 진동-우군 · 진암리(사곡) · 연화마을 · 반탄 · 반탄 · 연화마을 · 연화 · 가죽마을 · 청양가든 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (48개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 양화마을 · 가죽마을 · 연화 · 연화마을 · 반탄 · 반탄 · 연화마을 · 진암리(사곡) · 진동-우군 · 상촌 · 대구동 · 구정초교 · 용대-금성 · 구암 · 수의 · 수의 · 쇠마루-연탄리 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (46개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 연탄4리-금곡 · 연탄3리-쇠마루 · 연탄리-37사단 · 탑선리 · 보타사입구 · 금성 · 은암산단 · 은암리 · 은암리 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20204%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">206번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (41개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 청양(양화저리) · 은암리 · 은암리 · 은암산단 · 금성 · 보타사입구 · 탑선리 · 연탄리-37사단 · 연탄3리-쇠마루 · 연탄4리-금곡 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (54개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 쇠마루-연탄리 · 수의 · 수의 · 구암 · 용대-금성 · 구정초교 · 대구동 · 상촌 · 진동-우군 · 진암리(사곡) · 연화마을 · 반탄 · 반탄 · 연화마을 · 연화 · 가죽마을 · 청양가든 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20206%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">207번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (41개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 청양(양화저리) · 은암리 · 은암리 · 은암산단 · 금성 · 보타사입구 · 탑선리 · 연탄리-37사단 · 연탄3리-쇠마루 · 연탄4리-금곡 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (53개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 쇠마루-연탄리 · 수의 · 구암 · 용대-금성 · 구정초교 · 대구동 · 상촌 · 진동-우군 · 진암리(사곡) · 연화마을 · 반탄 · 반탄 · 연화마을 · 연화 · 가죽마을 · 청양가든 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20207%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">208번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 연탄리-문화회관</b> (41개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 관둘 · 상덕 · 하덕 · 하덕 · 중리 · 석탄 · 석탄 · 부창 · 부창 · 초평면 · 생곡 · 지전 · 부대앞 · 용정리 · 용정리 · 사산 · 사산 · 보현사 · 붕어마을 · 금오 · 화산리 · 은암리 · 청양(양화저리) · 은암리 · 은암리 · 은암산단 · 금성 · 보타사입구 · 탑선리 · 연탄리-37사단 · 연탄3리-쇠마루 · 연탄4리-금곡 · 연탄리-문화회관</p>
+<p class="desc"><b>증평군청 → 진천종합터미널</b> (49개 정류장) — 증평군청 · 증평우체국 · 상하수도사업소 · 삼보사거리 · 파라디아아파트 · 증평군의회 · 쇠마루-연탄리 · 수의 · 수의 · 구암 · 용대-금성 · 구정초교 · 대구동 · 상촌 · 진동-우군 · 진암리(사곡) · 연화마을 · 반탄 · 반탄 · 연화마을 · 연화 · 가죽마을 · 청양가든 · 청양(양화저리) · 은암리 · 화산리 · 오경 · 붕어마을 · 보현사 · 서낭골 · 사산 · 용정리 · 용정리 · 부대앞 · 지전 · 생곡 · 초평면 · 부창 · 부창 · 석탄 · 석탄 · 중리 · 하덕 · 하덕 · 상덕 · 관둘 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20208%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">210번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 안릉</b> (20개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · 옥당 · 장산맨션 아파트 · 진천시사신문앞 · 원앙골 · 진천농공단지 · 영화블렌하임아파트 · 문백농공단지 · 어룡 · 문상초등학교 · 장두 · 장두 · 외구 · 구곡리 · 중리 · 통산 · 죽전 · 안릉</p>
+<p class="desc"><b>배티 → 진천종합터미널</b> (21개 정류장) — 배티 · 안릉 · 죽전 · 통산 · 중리 · 구곡리 · 외구 · 장두 · 장두 · 문상초교 · 우경마을 · 어룡 · 문백농공단지 · 삼진아파트 · 진천농공단지 · 신정주공아파트 · 장산맨션 아파트 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20210%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">211번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 석복</b> (28개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · 옥당 · 장산맨션 아파트 · 진천시사신문앞 · 원앙골 · 진천농공단지 · 영화블렌하임아파트 · 문백농공단지 · 어룡 · 문상초등학교 · 장두 · 장두 · 외구 · 구곡리 · 중리 · 통산 · 죽전 · 안릉 · 배티 · 은여울중학교 · 갈탄리 · 은성 · 은탄 · 옥산 · 옥성 · 석복</p>
+<p class="desc"><b>봉옥 → 진천종합터미널</b> (29개 정류장) — 봉옥 · 봉옥 · 석복 · 옥산 · 은탄 · 은성 · 갈탄리 · 은여울중학교 · 배티 · 안릉 · 죽전 · 통산 · 중리 · 구곡리 · 외구 · 장두 · 장두 · 문상초교 · 우경마을 · 어룡 · 문백농공단지 · 삼진아파트 · 진천농공단지 · 신정주공아파트 · 장산맨션 아파트 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">230번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 보탑사</b> (21개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 진천읍사무소앞 · 신양4차 · 진천군청 · 교성리 · 길상사 · 충혼탑 · 대흥사 · 잣고개 · 석박 · 사석 · 삼거리 · 여사 · 성암초등학교 · 지암2리 · 하목 · 안평 · 하목 · 만뢰산자연생태공원 · 보탑사</p>
+<p class="desc"><b>보탑사 → 진천종합터미널</b> (28개 정류장) — 보탑사 · 보탑사 · 만뢰산자연생태공원 · 하목 · 안평 · 용소 · 밤나무골 · 문봉리 · 밤나무골 · 용소 · 보탑사삼거리 · 입장 · 성암초등학교 · 여사 · 사석 · 석박 · 잣고개 · 전원마을 · 전원마을 · 길상사 · 교성리 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>보탑사 → 진천종합터미널</b> (32개 정류장) — 보탑사 · 보탑사 · 만뢰산자연생태공원 · 하목 · 안평 · 용소 · 밤나무골 · 문봉리 · 밤나무골 · 용소 · 보탑사삼거리 · 입장 · 성암초등학교 · 여사 · 사석 · 석박 · 잣고개 · 전원마을 · 전원마을 · 길상사 · 교성리 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 진천여자중학교 · 진천중학교 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20230%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">231번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 보탑사</b> (26개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 진천읍사무소앞 · 신양4차 · 진천군청 · 교성리 · 길상사 · 충혼탑 · 대흥사 · 잣고개 · 석박 · 사석 · 삼거리 · 여사 · 성암초등학교 · 지암2리 · 하목 · 용소 · 밤나무골 · 문봉리 · 밤나무골 · 용소 · 안평 · 하목 · 만뢰산자연생태공원 · 보탑사</p>
+<p class="desc"><b>보탑사 → 진천종합터미널</b> (23개 정류장) — 보탑사 · 보탑사 · 만뢰산자연생태공원 · 하목 · 안평 · 보탑사삼거리 · 입장 · 성암초등학교 · 여사 · 사석 · 석박 · 잣고개 · 전원마을 · 전원마을 · 길상사 · 교성리 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20231%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">240번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 신리</b> (24개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 진천읍사무소앞 · 신양4차 · 진천군청 · 교성리 · 길상사 · 충혼탑 · 대흥사 · 잣고개 · 석박 · 사석 · 사석파출소/삼거리 · 골프존카운티 진천 입구 · 가술마을 · 놋점 · 지장마을 · 봉죽리 · 정송강사 · 어은 · 산직 · 흐네기 · 안기 · 신리</p>
+<p class="desc"><b>신리 → 진천종합터미널</b> (26개 정류장) — 신리 · 신리 · 안기 · 흐네기 · 산직 · 어은 · 정송강사 · 봉죽리 · 지장마을 · 놋점 · 가술마을 · 골프존카운티 진천 입구 · 사석 · 석박 · 잣고개 · 전원마을 · 전원마을 · 길상사 · 교성리 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20240%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">250번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 원암</b> (16개 정류장) — 진천종합터미널 · 진천중학교 · e편한세상.행복주택 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · 옥당 · 장산맨션 아파트 · 한건연립 · 풍림아이원 트리니움 · 우석대 · 천호빌라 · 미래 · 원암 · 원암</p>
+<p class="desc"><b>삼진아파트 → 진천종합터미널</b> (8개 정류장) — 삼진아파트 · 진천농공단지 · 신정주공아파트 · 장산맨션 아파트 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20250%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">251번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 원암</b> (16개 정류장) — 진천종합터미널 · 진천중학교 · e편한세상.행복주택 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · 옥당 · 장산맨션 아파트 · 한건연립 · 풍림아이원 트리니움 · 우석대 · 천호빌라 · 미래 · 원암 · 원암</p>
+<p class="desc"><b>삼진아파트 → 진천종합터미널</b> (6개 정류장) — 삼진아파트 · 진천농공단지 · 진천여자중학교 · 진천여자중학교 · 진천중학교 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20251%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">252번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 한건연립</b> (10개 정류장) — 진천종합터미널 · 진천중학교 · e편한세상.행복주택 · 생거진천전통시장 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · 옥당 · 장산맨션 아파트 · 한건연립</p>
+<p class="desc"><b>풍림아이원 트리니움 → 진천종합터미널</b> (10개 정류장) — 풍림아이원 트리니움 · 우석대 · 천호빌라 · 진천 종합스포츠타운 · 신정주공아파트 · 장산맨션 아파트 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20252%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">260번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 내동마을</b> (11개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 신양5차아파트 · 교성리 · 적현 · 중리마을 · 내동마을</p>
+<p class="desc"><b>취적 → 진천종합터미널</b> (17개 정류장) — 취적 · 내동마을 · 두건마을 · 행정 · 원장관 · 구봉 · 진천장관부영1차 · 우주동백2차남해오네뜨 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20260%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">261번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 내동마을</b> (11개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 신양5차아파트 · 교성리 · 적현 · 중리마을 · 내동마을</p>
+<p class="desc"><b>취적 → 진천종합터미널</b> (21개 정류장) — 취적 · 내동마을 · 두건마을 · 행정 · 원장관 · 구봉 · 진천장관부영1차 · 우주동백2차남해오네뜨 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 생거진천전통시장 · 진천여자중학교 · 진천여자중학교 · 진천중학교 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20261%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">300번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 사정마을</b> (22개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 명암리 · 동암말 · 명심체험마을 · 명심체험마을 · 동암말 · 명암리 · 일송정 · 두건 · 사정 · 상송 · 두주 · 사정마을</p>
+<p class="desc"><b>지구마을 → 진천종합터미널</b> (12개 정류장) — 지구마을 · 사정마을 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20300%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">301번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 사정마을</b> (24개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 명암리 · 동암말 · 명심체험마을 · 명암 · 발래기 · 명암 · 동암말 · 명암리 · 일송정 · 두건 · 사정 · 상송 · 두주 · 사정마을</p>
+<p class="desc"><b>지구마을 → 진천종합터미널</b> (12개 정류장) — 지구마을 · 사정마을 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20301%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">302번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 사정마을</b> (13개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정마을</p>
+<p class="desc"><b>지구마을 → 진천종합터미널</b> (27개 정류장) — 지구마을 · 사정마을 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 명암리 · 동암말 · 명암 · 발래기 · 명암 · 명심체험마을 · 동암말 · 명암리 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 사정마을</b> (16개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 사정마을</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20302%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">310번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 상노</b> (36개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 구수리 · 송탄 · 구메바위 · 하수문 · 수문 · 수문리 · 대문1리 · 대삼마을 · 대문1리 · 수문리 · 수문 · 하수문 · 백곡전자통신단지 · 개죽 · 노신 · 중로 · 중로 · 상노</p>
+<p class="desc"><b>엽돈재 → 진천종합터미널</b> (31개 정류장) — 엽돈재 · 엽돈재 · 상노 · 중로 · 중로 · 노신리 · 개죽 · 백곡전자통신단지 · 구메바위 · 송탄 · 구수리 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20310%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">311번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 입장(회차지)</b> (37개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 구수리 · 송탄 · 구메바위 · 백곡전자통신단지 · 개죽 · 노신 · 중로 · 중로 · 상노 · 엽돈재 · 청용저수지 · 바우덕이묘 · 도림리 · 도림1리(보통거리) · 도림1리 · 도림2리(신대) · 한성아파트 · 기로1리(기로) · 입장(회차지)</p>
+<p class="desc"><b>입장 → 진천종합터미널</b> (43개 정류장) — 입장 · 입장 · 입장(회차지) · 기로1리(기로) · 한성아파트 · 도림2리(신대) · 도림1리 · 도림1리(보통거리) · 도림리 · 대덕사 · 바우덕이묘 · 청용저수지 · 청룡(종점) · 엽돈재 · 상노 · 중로 · 중로 · 노신리 · 개죽 · 백곡전자통신단지 · 구메바위 · 송탄 · 구수리 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20311%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">312번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 상노</b> (27개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 구수리 · 송탄 · 구메바위 · 백곡전자통신단지 · 개죽 · 노신 · 중로 · 중로 · 상노</p>
+<p class="desc"><b>엽돈재 → 진천종합터미널</b> (29개 정류장) — 엽돈재 · 엽돈재 · 상노 · 중로 · 중로 · 노신리 · 개죽 · 백곡전자통신단지 · 구메바위 · 송탄 · 구수리 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20312%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">320번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 하백</b> (33개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 용진 · 용진 · 용덕 · 유곡 · 용덕리 · 양백교회 · 양백리 · 양백리 · 배티성지 · 양백리 · 배티마을 · 양백리 · 배티성지 · 양백리 · 하백</p>
+<p class="desc"><b>상백 → 진천종합터미널</b> (29개 정류장) — 상백 · 하백 · 양백리 · 양백교회 · 용덕리 · 유곡 · 용덕 · 용진 · 용진 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20320%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">321번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 학동</b> (24개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 용진 · 용진 · 성터 · 상봉 · 모니 · 학동</p>
+<p class="desc"><b>대명동 → 진천종합터미널</b> (46개 정류장) — 대명동 · 모니 · 상봉 · 성터 · 용덕 · 유곡 · 용덕리 · 양백교회 · 양백리 · 양백리 · 배티성지 · 양백리 · 배티마을 · 양백리 · 배티성지 · 양백리 · 하백 · 상백 · 하백 · 양백리 · 양백교회 · 용덕리 · 유곡 · 용덕 · 용진 · 용진 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 상노</b> (36개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 구수리 · 송탄 · 구메바위 · 하수문 · 수문 · 수문리 · 대문1리 · 대삼마을 · 대문1리 · 수문리 · 수문 · 하수문 · 백곡전자통신단지 · 개죽 · 노신 · 중로 · 중로 · 상노</p>
+<p class="desc"><b>엽돈재 → 진천종합터미널</b> (24개 정류장) — 엽돈재 · 엽돈재 · 상노 · 중로 · 중로 · 노신리 · 개죽 · 백곡전자통신단지 · 구메바위 · 송탄 · 구수리 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 하백</b> (37개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 용진 · 용진 · 성터 · 모니 · 상봉 · 성터 · 용덕 · 유곡 · 용덕리 · 양백교회 · 양백리 · 양백리 · 배티성지 · 양백리 · 배티마을 · 양백리 · 배티성지 · 양백리 · 하백</p>
+<p class="desc"><b>상백 → 진천종합터미널</b> (29개 정류장) — 상백 · 하백 · 양백리 · 양백교회 · 용덕리 · 유곡 · 용덕 · 용진 · 용진 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20321%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">330번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 학동</b> (24개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 테마공원 · 진천 장례식장 입구 · 일송정 · 두건 · 사정 · 상송 · 두주 · 장대 · 백곡 · 구수리 · 용진 · 용진 · 성터 · 상봉 · 모니 · 학동</p>
+<p class="desc"><b>대명동 → 진천종합터미널</b> (26개 정류장) — 대명동 · 모니 · 상봉 · 성터 · 용진 · 용진 · 구수리 · 백곡 · 용암 · 중학교 · 두주 · 상송 · 사정 · 두건 · 일송정 · 테마공원 · 행정 · 중리 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20330%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">500번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (63개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 죽동 · 진천선수촌 · 죽동 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 대소시장입구 · 태생리 · 한양아파트 · SK아파트 · 소석1리 · 천평2리 · 본대리 · 성본2리 · 부윤초등학교 · 도청2리 · 도청1리 · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (60개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 대소시장입구 · 태생리 · 한양아파트 · SK아파트 · 소석1리 · 천평2리 · 본대리 · 성본2리 · 부윤초등학교 · 도청2리 · 도청1리 · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20500%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">501번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (73개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 오류2리(방금이) · 청룡2리 · 용성리 · 용성1리 · 용성2리(마재) · 용성2리(작은내) · 양덕3리 · 장고개 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성파출소 · 덕정2리 · 덕정리 · 세보엠이씨 · 사창리 · 사창리 · 사창리 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20501%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">502번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (74개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 오류2리(방금이) · 청룡2리 · 청룡1리.영청골 · 용성리 · 용성1리 · 용성2리(마재) · 용성2리(작은내) · 양덕3리 · 장고개 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성파출소 · 덕정2리 · 덕정리 · 세보엠이씨 · 사창리 · 사창리 · 사창리 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20502%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">503번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (79개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원 중학교 · 광혜원고등학교 · 석미모닝파크2차 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 오류4리 · 한진아파트 · 태생1리 · 천평리 · 천평1리 · 선정2리 · 천평2리 · 선정2리 · 천평3리 · 선정3리(흥태동) · 선정리(냇거름) · 선정리 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성파출소 · 덕정2리 · 덕정리 · 세보엠이씨 · 사창리 · 사창리 · 사창리 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20503%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">504번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (72개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 오류4리 · 한진아파트 · 태생1리 · 천평리 · 천평1리 · 천평3리 · 선정3리(흥태동) · 선정리 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성파출소 · 덕정2리 · 덕정리 · 세보엠이씨 · 사창리 · 사창리 · 사창리 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20504%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">505번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (63개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정2리 · 소석리 · 수태1리 · 부윤1리 · 부윤 · 부윤1리 · 삼봉리 · 삼봉 · 유포 · 유포리 · 오선리(별산댕이) · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20505%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">506번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 감곡장호원역</b> (95개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 부영아파트 · 청용리 · 청용리 · 상곡리 · 상곡1리 · 음성축산물공판장 · 상곡리 · 상곡1리(매일) · 음성하이텍산업단지 · 용성3리 · 용성3리(가산이) · 용성2리(작은내) · 양덕3리 · 장고개 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성시장 · 삼성휴먼시아아파트 · 장고개 · 양덕3리 · 양덕2리 · 진양밸리 · 동리 · 대야리 · 용대리 · 용비1리(안터) · 능산2리(바위안) · 호산2리 · 산성리 · 관성1리 · 팔성2리 · 팔성1리 · 팔성리 · 신양2리 · 신양2리 · 생극터미널 · 신양2리 · 신양2리 · 팔성리 · 신양4리 · 차평리 · 방축리 · 원당1리 · 원당초등학교 · 원당리 · 주천리 · 주천리 · 오향6리 · 감곡장례식장 · 오향3리 · 감곡중학교 · 감곡면행정복지센터 · 감곡 · 왕장리 · 왕장3리 · 다리앞 · 왕장3리 · 감곡장호원역</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20506%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">508번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (73개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 부영아파트 · 청용리 · 청용리 · 상곡리 · 상곡1리 · 음성축산물공판장 · 상곡리 · 상곡1리(매일) · 음성하이텍산업단지 · 용성3리 · 용성3리(가산이) · 용성2리(작은내) · 양덕3리 · 장고개 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성파출소 · 덕정2리 · 덕정리 · 세보엠이씨 · 사창리 · 사창리 · 사창리 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20508%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">509번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (84개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 부영아파트 · 청용리 · 청용리 · 상곡리 · 상곡1리 · 음성축산물공판장 · 상곡리 · 상곡1리(매일) · 음성하이텍산업단지 · 용성3리 · 용성3리(가산이) · 용성2리(작은내) · 양덕3리 · 장고개 · 삼성휴먼시아아파트 · 삼성시장 · 삼성터미널 · 삼성시장 · 삼성휴먼시아아파트 · 장고개 · 양덕3리 · 양덕2리 · 진양밸리 · 동리 · 대야리 · 용대리 · 용비1리(안터) · 능산2리(바위안) · 능산2리 · 호산1리 · 능산리 · 능산1리 · 구계2리 · 구계1리 · 방죽말 · 내곡리.쌍봉초교 · 쌍봉1리 · 쌍봉2리 · 내송2리 · 내송2리 · 우원아파트 · 내송1리 · 내송1리 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20509%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">510번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 삼호2리</b> (30개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 근어 · 내산1리 · 삼호1리(쇠머리) · 삼호2리</p>
+<p class="desc"><b>대소면행정복지센터 → 진천종합터미널</b> (25개 정류장) — 대소면행정복지센터 · 삼호2리 · 삼호1리(쇠머리) · 내산1리 · 근어 · 죽현 · 사동 · 갑을아파트 · 문화마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20510%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">511번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (49개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 근어 · 내산1리 · 삼호1리(쇠머리) · 삼호2리 · 대소면행정복지센터 · 대소시장입구 · 태생리 · 한양아파트 · SK아파트 · 소석1리 · 천평2리 · 본대리 · 성본2리 · 부윤초등학교 · 도청2리 · 도청1리 · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20511%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">512번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (50개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 근어 · 내산1리 · 내산4리 · 삼호1리(쇠머리) · 삼호2리 · 대소면행정복지센터 · 대소시장입구 · 태생리 · 한양아파트 · SK아파트 · 소석1리 · 천평2리 · 본대리 · 성본2리 · 부윤초등학교 · 도청2리 · 도청1리 · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20512%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">513번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 무극버스터미널</b> (65개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 근어 · 내산1리 · 내산4리 · 삼호1리(쇠머리) · 삼호2리 · 대소면행정복지센터 · 대소시장입구 · 태생리 · 한양아파트 · SK아파트 · 소석1리 · 천평2리 · 본대리 · 광일아파트 · 본대1리 · 본대2리(매터골) · 부평 · 선정4리 · 부평 · 본대2리(매터골) · 행정 · 행제리 · 하강구 · 연방죽 · 행제1리(연방죽) · 연방죽 · 행제리 · 신평리 · 신평리 · 청일 · 도청1리 · 도청1리 · 오선리 · 농공단지 · 금왕읍사무소 · 장미아파트 · 무극3리 · 무극2리 · 무극버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20513%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">520번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 광혜원시외버스터미널</b> (39개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 문화마을 · 갑을아파트 · 금구초등학교 · 죽현 · 죽현 · 용소 · 회안 · 금천마을 · 죽동 · 진천선수촌 · 죽동 · 선수촌입구 · 죽동 · 파인팰리스아파트 · 산일아파트 · 광혜원버스공동정류소 · 광혜원시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20520%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">530번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 금강공업</b> (34개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 궁동 · 서원 · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 신대마을 · 화양마을 · 당골마을 · 사당리 · 미잠리 · 미잠리 · 신정 · 미정마을 · 홍개삼거리 · 미잠리 · 금강공업</p>
+<p class="desc"><b>신척리(홍개) → 진천종합터미널</b> (35개 정류장) — 신척리(홍개) · 금강공업 · 미잠리 · 홍개삼거리 · 미정마을 · 신정 · 미잠리 · 사당리 · 당골마을 · 화양마을 · 신대마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 서원 · 궁동 · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 금강공업</b> (33개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 신대마을 · 화양마을 · 당골마을 · 사당리 · 미잠리 · 미잠리 · 신정 · 미정마을 · 홍개삼거리 · 미잠리 · 금강공업</p>
+<p class="desc"><b>신척리(홍개) → 진천종합터미널</b> (34개 정류장) — 신척리(홍개) · 금강공업 · 미잠리 · 홍개삼거리 · 미정마을 · 미잠리 · 사당리 · 당골마을 · 화양마을 · 신대마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20530%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">531번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 금강공업</b> (33개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 신대마을 · 화양마을 · 당골마을 · 사당리 · 미잠리 · 미잠리 · 미정마을 · 미정마을 · 홍개삼거리 · 미잠리 · 금강공업</p>
+<p class="desc"><b>신척리(홍개) → 진천종합터미널</b> (36개 정류장) — 신척리(홍개) · 금강공업 · 미잠리 · 홍개삼거리 · 미정마을 · 신정 · 미잠리 · 사당리 · 당골마을 · 화양마을 · 신대마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 서원 · 궁골 · 궁동 · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>진천종합터미널 → 신척리(홍개)</b> (34개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 우주동백아파트 · 진천중앙교회 · 부영아파트 · 새반지 · 축협가축시장앞 · 은행정 · 학성초교 · 도산 · 중산(중정마을) · 중복 · SKC진천공장 · 이월농공단지 · 이월(이월중학교) · 이월 · 대막 · 신대마을 · 화양마을 · 당골마을 · 사당리 · 미잠리 · 미잠리 · 미정마을 · 미정마을 · 홍개삼거리 · 미잠리 · 금강공업 · 신척리(홍개)</p>
+<p class="desc"><b>가척 → 진천종합터미널</b> (36개 정류장) — 가척 · 신척리(홍개) · 금강공업 · 미잠리 · 홍개삼거리 · 미정마을 · 신정 · 미잠리 · 사당리 · 당골마을 · 화양마을 · 신대마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20531%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">532번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 신척리(홍개)</b> (24개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 산호오크힐아파트 · 새터 · 사송정 · 동곡 · 자래마을 · 성평.잿들 · 도종 · 신도종 · 월촌 · 월촌 · 물미마을 · 신정 · 미정마을 · 홍개삼거리 · 미잠리 · 금강공업 · 신척리(홍개)</p>
+<p class="desc"><b>가척 → 진천종합터미널</b> (26개 정류장) — 가척 · 신척리(홍개) · 금강공업 · 미잠리 · 홍개삼거리 · 미정마을 · 신정 · 물미마을 · 월촌 · 월촌 · 월드BMC · 신도종 · 도종 · 성평.잿들 · 자래마을 · 동곡 · 사송정 · 새터 · 산호오크힐아파트 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20532%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">540번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 장관리</b> (10개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 원장관 · 장관리</p>
+<p class="desc"><b>사지마을 → 진천종합터미널</b> (17개 정류장) — 사지마을 · 사곡리 · 은행정 · 수평 · 반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20540%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">541번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 장관리</b> (10개 정류장) — 진천종합터미널 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 중리 · 행정 · 원장관 · 장관리</p>
+<p class="desc"><b>사지마을 → 진천종합터미널</b> (22개 정류장) — 사지마을 · 사곡리 · 은행정 · 사곡리 · 궁동 · 궁골 · 궁동 · 사곡리 · 수평 · 반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20541%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">550번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>진천종합터미널 → 물미마을</b> (18개 정류장) — 진천종합터미널 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 읍내4리 · 산호오크힐아파트 · 새터 · 사송정 · 동곡 · 자래마을 · 성평.잿들 · 도종 · 신도종 · 월촌 · 월촌 · 물미마을</p>
+<p class="desc"><b>신정 → 진천종합터미널</b> (20개 정류장) — 신정 · 물미마을 · 월촌 · 월촌 · 월드BMC · 신도종 · 도종 · 성평.잿들 · 자래마을 · 동곡 · 사송정 · 새터 · 산호오크힐아파트 · 진천신협 · 읍내2리/진천중앙시장 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20550%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">560번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>광혜원시외버스터미널 → 월성리</b> (3개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 월성리</p>
+<p class="desc"><b>월곡마을 → 광혜원시외버스터미널</b> (4개 정류장) — 월곡마을 · 월성리 · 광혜원버스공동정류소 · 광혜원시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20560%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">570번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>광혜원시외버스터미널 → 광혜원면 노인회분회</b> (7개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 광혜원 중학교 · 태화인력 솔루션 · 한국다우케미칼 실리콘 · 한국야금(주) · 광혜원면 노인회분회</p>
+<p class="desc"><b>구암리 → 광혜원시외버스터미널</b> (8개 정류장) — 구암리 · 구암리 · 광혜원면 노인회분회 · 한국야금(주) · 한국다우케미칼 실리콘 · 태화인력 솔루션 · 광혜원버스공동정류소 · 광혜원시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20570%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">571번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>광혜원시외버스터미널 → 진천종합터미널</b> (38개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 산일아파트 · 파인팰리스아파트 · 죽동 · 금천마을 · 회안 · 용소 · 동국제약 · 죽현 · 죽현 · 사동 · 갑을아파트 · 문화마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="desc"><b>광혜원시외버스터미널 → 진천종합터미널</b> (41개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 산일아파트 · 파인팰리스아파트 · 죽동 · 죽동 · 진천선수촌 · 죽동 · 금천마을 · 회안 · 용소 · 동국제약 · 죽현 · 죽현 · 사동 · 갑을아파트 · 문화마을 · 대막 · 이월터미널 · 이월 · 이월농공단지 · SKC진천공장 · 신당 · 중산(중정마을) · 도산 · 학성초교 · 은행정 · 축협가축시장앞 · 새반지 · 부영아파트 · 진천소방서 · 우주동백아파트 · 벽암휴먼시아아파트 · 신양5차아파트 · 한전. 진천군청 · 진천교육청 · 농협중앙회 · (구)진천 경찰서 · 우리치과 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20571%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">580번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>광혜원시외버스터미널 → 작은실원</b> (5개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 광혜원 중학교 · 광혜원고등학교 · 작은실원</p>
+<p class="desc"><b>실원 → 광혜원시외버스터미널</b> (4개 정류장) — 실원 · 석미모닝파크2차 · 광혜원버스공동정류소 · 광혜원시외버스터미널</p>
+<p class="desc"><b>광혜원시외버스터미널 → 작은실원</b> (4개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 광혜원 중학교 · 작은실원</p>
+<p class="desc"><b>실원 → 광혜원시외버스터미널</b> (5개 정류장) — 실원 · 실원 · 석미모닝파크2차 · 광혜원버스공동정류소 · 광혜원시외버스터미널</p>
+<p class="desc"><b>광혜원시외버스터미널 → 진천종합터미널</b> (34개 정류장) — 광혜원시외버스터미널 · 광혜원버스공동정류소 · 광혜원 중학교 · 작은실원 · 실원 · 실원 · 석미모닝파크2차 · 광혜원버스공동정류소 · 광혜원시외버스터미널 · 중방골 · 산수화아파트 · 대소IC · 오류3리 · 음성물류단지 · 대소면행정복지센터 · 대소시장입구 · 대소중학교 · 기흥윗마을아파트 · 삼정리 · 신다랭이 · 하태 · 가신마을 · 덕산 · 상목 · 하목 · 귀농 · 귀농1구.2구 · 매산 · 가암 · 진천I.C(상신리) · 진천여자중학교 · 생거진천전통시장 · 진천신협 · 진천종합터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%EC%A7%84%EC%B2%9C%20580%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/jincheon/">🏠 진천군 생활정보</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/jincheon/guide/dong/">🏘️ 동·읍·면별 7곳</a></li>
+</ul>
+<p class="fine">진천군 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
